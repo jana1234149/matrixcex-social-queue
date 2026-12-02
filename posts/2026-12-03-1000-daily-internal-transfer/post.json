@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-03-1000-daily-internal-transfer",
+  "at": "2026-12-03T10:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "telegram:en",
+    "facebook",
+    "x:main"
+  ],
+  "text": {
+    "ar": "🔁 تستطيع إرسال عملات إلى عميل آخر في المنصة بلا رسوم ويصل فوراً: حسابي ← تحويل داخلي، اكتب رقم حسابه (UID) أو بريده، اضغط «تحقق» لترى أول حرفين من اسمه، أكّد ثم اكتب رمز التأكيد كما في السحب. التحويل نهائي ولا يُلغى، فتأكد من المستلم ولا تحوّل لشخص لا تعرفه. له حد يومي، والعملات التي وصلتك بتحويل لا تُحوَّل مرة أخرى قبل 24 ساعة، وسحبها خلال 72 ساعة يراجعه فريقنا.\n\n🔗 matrixcex.com",
+    "en": "🔁 You can send coins to another customer of the platform with no fee, and it arrives at once: My account → Internal transfer, write his account number (UID) or e-mail, press «Check» to see the first letters of his name, confirm, then type the confirmation code as for a withdrawal. A transfer is final and cannot be undone, so check the recipient and never send to someone you do not know. There is a daily limit, coins you received by transfer cannot be sent on for 24 hours, and withdrawing them within 72 hours is reviewed by our team.\n\n🔗 matrixcex.com"
+  },
+  "x": "🔁 التحويل نهائي ولا يُلغى، فتأكد من المستلم ولا تحوّل لشخص لا تعرفه. له حد يومي، والعملات التي وصلتك بتحويل لا تُحوَّل مرة أخرى قبل 24 ساعة، وسحبها خلال 72 ساعة يراجعه فريقنا.\n🔗 matrixcex.com",
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
