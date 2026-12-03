@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-03-1900-contest-extended",
+  "at": "2026-12-03T19:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "telegram:en",
+    "facebook",
+    "x:main",
+    "telegram:-1001413343814"
+  ],
+  "text": {
+    "ar": "📣 تمديد مسابقة ماتركس للتداول التجريبي\n\nشرط المسابقة هو 100 مشارك مؤهل، ولم يكتمل العدد بعد، فتقرر تمديد المسابقة حتى 1 فبراير 2027 الساعة 23:59 بتوقيت دمشق، وتستمر حتى يكتمل العدد.\n\nشروط التأهل كما هي، والانضمام ما زال مفتوحاً: سجّل على matrixcex.com، ثم العقود الآجلة ← المسابقة ← «انضم».\n\n🔗 matrixcex.com\n\nالمسابقة تعليمية تجريبية وليست نصيحة استثمارية",
+    "en": "📣 Matrix demo trading contest extended\n\nThe contest requires 100 qualified participants, and that number has not been reached yet, so the contest is extended until 1 February 2027, 23:59 Damascus time, and continues until the number is reached.\n\nQualification rules are unchanged and joining is still open: sign up on matrixcex.com, then Futures → Contest → «Join».\n\n🔗 matrixcex.com\n\nAn educational demo contest, not investment advice."
+  },
+  "x": "📣 تمديد مسابقة ماتركس للتداول التجريبي\n\nلم يكتمل شرط 100 مشارك مؤهل، فمُدّدت المسابقة حتى 1 فبراير 2027 الساعة 23:59 بتوقيت دمشق.\n\n🔗 matrixcex.com\n\nالمسابقة تعليمية تجريبية وليست نصيحة استثمارية",
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
