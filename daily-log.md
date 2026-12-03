@@ -61,3 +61,4 @@
 - 2026-12-01 | posts/2026-12-02-1000-daily-p2p-agents-apply | P2P agents: how to apply + what an agent gets (approved P2P-APPLY, P2P-GETS sentences verbatim; x: P2P-APPLY; normal rotation, P2P last used 17 Nov)
 - 2026-12-01 | posts/2026-12-02-1400-mtix-purpose-2015-official | MTIX token post (approved MTIX-OFFICIAL, MTIX-PURPOSE, MATRIX-2015 sentences verbatim; no safety line, 25 Nov post had one)
 - 2026-12-02 | posts/2026-12-03-1000-daily-internal-transfer | platform feature: internal transfer between customers (approved TRANSFER-INTERNAL answer verbatim, ar/en; x: its 2nd and 3rd sentences verbatim; normal rotation, topic never used before)
+- 2026-12-03 | posts/2026-12-04-1000-daily-real-futures-access | real futures: opening + what you need (approved FUTURES-LIVE, FUTURES-LIVE-ACCESS sentences verbatim + kb.md risk line; x: the two approved sentences; normal rotation, futures last daily 13 Nov)

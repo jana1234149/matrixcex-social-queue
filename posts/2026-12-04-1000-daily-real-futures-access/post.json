@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-04-1000-daily-real-futures-access",
+  "at": "2026-12-04T10:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "telegram:en",
+    "facebook",
+    "x:main"
+  ],
+  "text": {
+    "ar": "📈 العقود الآجلة بأموال حقيقية تُفتح أولاً بالدعوة، ثم للجميع لاحقاً. الموعد يُعلن على الحسابات الرسمية فقط.\n\n✅ للعقود الحقيقية تحتاج: هوية موثقة من المستوى 2، وتطبيق مصادقة أو مفتاح مرور، والنجاح في اختبار قصير عن المخاطر، وبلداً مسموحاً.\n\n📺 https://youtube.com/@matrix-exchange\n\n⚠️ تداول العقود الآجلة بالرافعة عالي المخاطر وقد يؤدي إلى خسارة كامل رأس المال.\n\n🔗 matrixcex.com",
+    "en": "📈 Real-money futures open first by invitation, and to everyone later. The date is announced on the official accounts only.\n\n✅ For real futures you need: identity verified at level 2, an authenticator app or a passkey, a passed short risk quiz, and an allowed country.\n\n📺 https://youtube.com/@matrix-exchange\n\n⚠️ Leveraged futures trading is high risk and may lead to the loss of all your capital.\n\n🔗 matrixcex.com"
+  },
+  "x": "📈 العقود الآجلة بأموال حقيقية تُفتح أولاً بالدعوة، ثم للجميع لاحقاً. الموعد يُعلن على الحسابات الرسمية فقط.\n\n✅ للعقود الحقيقية تحتاج: هوية موثقة من المستوى 2، وتطبيق مصادقة أو مفتاح مرور، والنجاح في اختبار قصير عن المخاطر، وبلداً مسموحاً.\n\n🔗 matrixcex.com",
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
