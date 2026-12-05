@@ -64,3 +64,4 @@
 - 2026-12-03 | posts/2026-12-04-1000-daily-real-futures-access | real futures: opening + what you need (approved FUTURES-LIVE, FUTURES-LIVE-ACCESS sentences verbatim + kb.md risk line; x: the two approved sentences; normal rotation, futures last daily 13 Nov)
 - 2026-12-04 | posts/2026-12-05-1000-daily-contest-join-board | contest newcomer: how to join + trading rules + live board (approved CONTEST-OPEN, TRADING, BOARD sentences + RISK 2nd/3rd sentences verbatim + contest disclaimer; x: CONTEST-OPEN; contest extended to 1 Feb 2027 so joiners can still qualify; contest daily last used 23 Nov)
 - 2026-12-04 | posts/2026-12-05-1400-mtix-about-2015-scam | MTIX token post (MTIX-ABOUT, MATRIX-2015, MTIX-SCAM verbatim ar/en; safety reminder included)
+- 2026-12-05 | posts/2026-12-06-1000-daily-security-official | account safety: SECURITY + OFFICIAL + SUPPORT answers verbatim (ar/en; x: SECURITY); normal rotation after the campaign, safety last daily 22 Nov
