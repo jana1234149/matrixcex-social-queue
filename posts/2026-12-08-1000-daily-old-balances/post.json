@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-08-1000-daily-old-balances",
+  "at": "2026-12-08T10:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "telegram:en",
+    "facebook",
+    "x:main"
+  ],
+  "text": {
+    "ar": "🗂️ الأرصدة المسجّلة في حسابات المنصة القديمة تُراجع بعد التحقق من هوية صاحب الحساب ومطابقة الرصيد. تفاصيل النقل وشروطه ومواعيده تُعلن على الحسابات الرسمية فقط. لن يُطلب منك دفع أي رسوم أو إرسال أي أموال لنقل رصيدك.\n\n✉️ للتواصل الرسمي: info@matrixgroups.net\n\n🔗 matrixcex.com",
+    "en": "🗂️ Balances recorded in old-platform accounts are reviewed after the account holder's identity is verified and the balance is matched. Transfer details, conditions and dates are announced on the official accounts only. You will never be asked to pay any fee or send any money to move your balance.\n\n✉️ Official contact: info@matrixgroups.net\n\n🔗 matrixcex.com"
+  },
+  "x": "🗂️ الأرصدة المسجّلة في حسابات المنصة القديمة تُراجع بعد التحقق من هوية صاحب الحساب ومطابقة الرصيد. تفاصيل النقل وشروطه ومواعيده تُعلن على الحسابات الرسمية فقط. لن يُطلب منك دفع أي رسوم أو إرسال أي أموال لنقل رصيدك.\n🔗 matrixcex.com",
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
