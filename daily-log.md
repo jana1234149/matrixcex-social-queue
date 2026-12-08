@@ -68,3 +68,4 @@
 - 2026-12-06 | posts/2026-12-07-1000-daily-referral-lesson | referral: lesson 11 of the user guide (kb.md) + approved REFERRAL sentence verbatim (ar/en; x same); normal rotation, referral last daily 19 Nov
 - 2026-12-06 | posts/2026-12-07-1400-mtix-purpose-official-notransfer | MTIX token post (MTIX-OFFICIAL, MTIX-PURPOSE, MTIX-NO-TRANSFER verbatim ar/en; safety reminder included)
 - 2026-12-07 | posts/2026-12-08-1000-daily-old-balances | old-platform balances: approved OLD-BALANCES + SUPPORT sentences verbatim (ar/en; x: OLD-BALANCES); normal rotation, old balances not in the last 7 dailies
+- 2026-12-08 | posts/2026-12-09-1000-daily-android-app | Android app: approved APP sentence verbatim (ar/en; x: APP without the iPhone line); normal rotation, app last daily 26 Nov
