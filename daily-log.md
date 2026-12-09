@@ -70,3 +70,4 @@
 - 2026-12-07 | posts/2026-12-08-1000-daily-old-balances | old-platform balances: approved OLD-BALANCES + SUPPORT sentences verbatim (ar/en; x: OLD-BALANCES); normal rotation, old balances not in the last 7 dailies
 - 2026-12-08 | posts/2026-12-09-1000-daily-android-app | Android app: approved APP sentence verbatim (ar/en; x: APP without the iPhone line); normal rotation, app last daily 26 Nov
 - 2026-12-08 | posts/2026-12-09-1400-mtix-about-purpose-scam | MTIX token post (MTIX-ABOUT, MTIX-PURPOSE, MTIX-SCAM verbatim ar/en; safety reminder included)
+- 2026-12-09 | posts/2026-12-10-1000-daily-2fa-prize | 2FA for the contest prize + account safety (approved TWOFA and SECURITY sentences verbatim, ar/en; x: TWOFA + disclaimer); normal rotation, 2FA last daily 8 Nov; contest runs to 1 Feb 2027 per kb.md
