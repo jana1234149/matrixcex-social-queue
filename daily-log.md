@@ -72,3 +72,4 @@
 - 2026-12-08 | posts/2026-12-09-1400-mtix-about-purpose-scam | MTIX token post (MTIX-ABOUT, MTIX-PURPOSE, MTIX-SCAM verbatim ar/en; safety reminder included)
 - 2026-12-09 | posts/2026-12-10-1000-daily-2fa-prize | 2FA for the contest prize + account safety (approved TWOFA and SECURITY sentences verbatim, ar/en; x: TWOFA + disclaimer); normal rotation, 2FA last daily 8 Nov; contest runs to 1 Feb 2027 per kb.md
 - 2026-12-10 | posts/2026-12-11-1000-daily-contest-fair-play | contest fair play: approved ELIGIBILITY, DISQUALIFY, BUGS sentences verbatim + contest disclaimer (ar/en; x: ELIGIBILITY); normal rotation, fair play last used 20 Nov, not in the last 7 dailies
+- 2026-12-11 | posts/2026-12-12-1000-daily-contest-kyc-join | contest: identity check needed only for the prize, joining open (approved CONTEST-KYC + CONTEST-OPEN verbatim + contest disclaimer, ar/en; x: CONTEST-KYC); normal rotation, identity topic last daily 27 Nov
