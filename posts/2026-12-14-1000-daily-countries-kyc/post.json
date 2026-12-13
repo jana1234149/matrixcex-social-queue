@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-14-1000-daily-countries-kyc",
+  "at": "2026-12-14T10:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "telegram:en",
+    "facebook",
+    "x:main"
+  ],
+  "text": {
+    "ar": "🌍 أين تتوفر MatrixCEX؟\n\nالمنصة غير متاحة في: الولايات المتحدة، كندا، هولندا، روسيا، كوبا، إيران، كوريا الشمالية، تركيا، إسرائيل.\n\n🪪 التحقق من الهوية إلزامي للتداول الحقيقي وللسحب، ولاستلام جائزة المسابقة.\n\n📩 للتواصل الرسمي: info@matrixgroups.net\n\n🔗 matrixcex.com\n\nالمسابقة تعليمية تجريبية وليست نصيحة استثمارية",
+    "en": "🌍 Where is MatrixCEX available?\n\nThe platform is not available in: the United States, Canada, the Netherlands, Russia, Cuba, Iran, North Korea, Turkey and Israel.\n\n🪪 Identity verification is required for real trading and withdrawals, and to collect a contest prize.\n\n📩 Official contact: info@matrixgroups.net\n\n🔗 matrixcex.com\n\nAn educational demo contest, not investment advice."
+  },
+  "x": "🌍 المنصة غير متاحة في: الولايات المتحدة، كندا، هولندا، روسيا، كوبا، إيران، كوريا الشمالية، تركيا، إسرائيل.\n🪪 التحقق من الهوية إلزامي للتداول الحقيقي وللسحب، ولاستلام جائزة المسابقة.\n🔗 matrixcex.com",
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
