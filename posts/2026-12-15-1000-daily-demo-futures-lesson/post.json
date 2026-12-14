@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-15-1000-daily-demo-futures-lesson",
+  "at": "2026-12-15T10:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "telegram:en",
+    "facebook",
+    "x:main"
+  ],
+  "text": {
+    "ar": "🎓 تعلّم قبل أن تتداول\n\nفي الدرس 9 من دليل استخدام ماتركس نشرح العقود الآجلة التجريبية خطوة بخطوة: البدء التجريبي، واختيار العقد، وفتح المركز ثم إغلاقه، بأموال تجريبية فقط.\n\n🎬 شاهد الدرس على قناتنا في يوتيوب: https://www.youtube.com/@matrix-exchange\n\n⚠️ المسابقة تعليمية تجريبية وليست نصيحة استثمارية. تداول العقود الآجلة بالرافعة عالي المخاطر وقد يؤدي إلى خسارة كامل رأس المال. الأرباح غير مضمونة.\n\n🔗 matrixcex.com",
+    "en": "🎓 Learn before you trade\n\nIn lesson 9 of the Matrix user guide we explain demo futures step by step: starting demo trading, choosing a contract, and opening and then closing a position, with demo money only.\n\n🎬 Watch the lesson on our YouTube channel: https://www.youtube.com/@matrix-exchange\n\n⚠️ An educational demo contest, not investment advice. Leveraged futures trading is high risk and can lose all of your capital. Profits are not guaranteed.\n\n🔗 matrixcex.com"
+  },
+  "x": "🎓 تعلّم قبل أن تتداول: الدرس 9 من دليل استخدام ماتركس يشرح العقود الآجلة التجريبية خطوة بخطوة، بأموال تجريبية فقط.\n🎬 https://www.youtube.com/@matrix-exchange\n⚠️ المسابقة تعليمية تجريبية وليست نصيحة استثمارية\n🔗 matrixcex.com",
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
