@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-17-1300-p2p-video-ar",
+  "at": "2026-12-17T13:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "facebook",
+    "x:main"
+  ],
+  "text": {
+    "ar": "🤝 كن وكيل P2P في MatrixCEX\n\nطلبات وكلاء P2P مفتوحة وتُجمع الآن: اكتب /p2p في المحادثة الخاصة مع @MatrixCex_bot. التفعيل الفعلي بعد إطلاق المنصة وفتح الإيداع، وكل قبول بقرار الإدارة بعد المراجعة.\n\n🎁 يحصل وكيل P2P على: صفر رسوم P2P لأول 3 أشهر ثم رسوم مخفضة حسب المستوى، وشارة \"وكيل معتمد\"، وعمولة 20% من رسوم تداول من يجلبهم لمدة 6 أشهر، ودعم مباشر.\n\n📋 المطلوب من وكيل P2P: تحقق كامل من الهوية، وطرق دفع باسمه فقط، و100 طلب مكتمل على الأقل بنسبة إتمام 95% أو أكثر، ووديعة ضمان USDT بعد فتح الإيداع: 500 للبرونزي، 2,000 للفضي، 5,000 للذهبي، والرد على الطلبات خلال 15 دقيقة في ساعات عمله المعلنة، والتزام مكتوب بقواعد مكافحة غسل الأموال.\n\n🔗 matrixcex.com",
+    "en": "🤝 Become a MatrixCEX P2P agent\n\nP2P agent applications are open now: send /p2p in a private chat with @MatrixCex_bot. Activation comes after launch and the opening of deposits, and every approval is the management's decision after review.\n\n🎁 A P2P agent gets: zero P2P fees for the first 3 months then reduced fees by level, an \"approved agent\" badge, 20% of the trading fees of the users they bring for 6 months, and direct support.\n\n📋 A P2P agent needs: full identity checks, payment methods in their own name only, at least 100 completed orders at 95% or more, a USDT security deposit after deposits open (500 bronze, 2,000 silver, 5,000 gold), replies to orders within 15 minutes during their declared working hours, and a written anti-money-laundering commitment.\n\n🔗 matrixcex.com"
+  },
+  "media": "p2p_ar.mp4",
+  "media_type": "video",
+  "pin": false,
+  "x": "🤝 طلبات وكلاء P2P مفتوحة وتُجمع الآن: اكتب /p2p في المحادثة الخاصة مع @MatrixCex_bot. التفعيل الفعلي بعد إطلاق المنصة وفتح الإيداع، وكل قبول بقرار الإدارة بعد المراجعة.\n🔗 matrixcex.com"
+}
