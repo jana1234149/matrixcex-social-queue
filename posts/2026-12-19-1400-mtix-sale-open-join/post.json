@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-19-1400-mtix-sale-open-join",
+  "at": "2026-12-19T14:00:00+03:00",
+  "targets": [
+    "facebook:mtix",
+    "x:mtix",
+    "telegram:-1001549262082",
+    "telegram:-1001413343814"
+  ],
+  "text": {
+    "ar": "🟢 البيع المباشر مفتوح الآن على الموقع الرسمي بسعر ثابت 0.001 USDT، من 10 إلى 5,000 USDT لكل محفظة.\n👉 إذا رغبت بالمشاركة، الخطوات على matrixstoken.com/how-to-buy\n⚠️ العملات الرقمية عالية المخاطر، وهذا ليس نصيحة استثمارية. البيع غير متاح لسكان تركيا.\n🔗 matrixstoken.com/#sale",
+    "en": "🟢 The direct sale is open now on the official site at a fixed 0.001 USDT, from 10 to 5,000 USDT per wallet.\n👉 If you'd like to take part, the steps are at matrixstoken.com/how-to-buy\n⚠️ Crypto is high risk; this is not investment advice. Not available to residents of Turkey.\n🔗 matrixstoken.com/#sale"
+  },
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
