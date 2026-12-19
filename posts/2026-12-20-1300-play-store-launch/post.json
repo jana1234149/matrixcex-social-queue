@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-20-1300-play-store-launch",
+  "at": "2026-12-20T13:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "telegram:en",
+    "facebook",
+    "x:main"
+  ],
+  "text": {
+    "ar": "📱 تطبيق MatrixCEX صار متوفراً على Google Play.\n\nما في التطبيق:\n• سوق P2P لتداول USDT بين العملاء في سوريا والعراق\n• محفظة للإيداع والسحب على شبكة TRON (TRC20)\n• عقود آجلة تجريبية برصيد افتراضي للتدرّب\n• المسابقة التعليمية التجريبية\n• دعم فني بالعربية والإنجليزية والتركية\n\nرابط التنزيل في الصفحة الرسمية: matrixcex.com/app\nمن ثبّت التطبيق من الموقع يستطيع التحديث من المتجر دون حذفه.\n\n⚠️ التداول في الأصول الرقمية عالي المخاطر وقد تخسر جزءاً من مالك أو كله. المحتوى ليس نصيحة استثمارية. للبالغين 18 عاماً فأكثر.",
+    "en": "📱 The MatrixCEX app is now available on Google Play.\n\nInside the app:\n• P2P market to trade USDT between customers in Syria and Iraq\n• Wallet with deposits and withdrawals on TRON (TRC20)\n• Demo futures with a virtual balance for practice\n• The educational demo contest\n• Support in Arabic, English and Turkish\n\nDownload link on the official page: matrixcex.com/app\nIf you installed the app from our website, you can update from the store without uninstalling.\n\n⚠️ Digital asset trading carries high risk and you may lose some or all of your money. Content is not investment advice. For ages 18+."
+  },
+  "x": "📱 تطبيق MatrixCEX صار متوفراً على Google Play. رابط التنزيل: matrixcex.com/app",
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
