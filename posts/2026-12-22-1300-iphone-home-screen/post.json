@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-22-1300-iphone-home-screen",
+  "at": "2026-12-22T13:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "telegram:en",
+    "facebook",
+    "x:main"
+  ],
+  "text": {
+    "ar": "📱 منصة MatrixCEX على شاشة الآيفون الرئيسية.\n\nتستطيع إضافة المنصة إلى شاشة هاتفك الرئيسية لتفتح مثل التطبيق، بلا شريط المتصفح:\n1. افتح matrixcex.com في Safari\n2. اضغط زر المشاركة\n3. اختر «إضافة إلى الشاشة الرئيسية» ثم «إضافة»\n4. افتح أيقونة MatrixCEX من الشاشة الرئيسية\n\nنصيحة: أنشئ حسابك وفعّله من Safari أولاً، ثم أضف الأيقونة، لأن رابط التفعيل في البريد يفتح في متصفح الجهاز الافتراضي.\n\nهذه ليست من متجر التطبيقات: المنصة نفسها تفتح من أيقونة على شاشتك. مستخدمو أندرويد يجدون التطبيق على Google Play عبر matrixcex.com/app\n\n⚠️ التداول في الأصول الرقمية عالي المخاطر وقد تخسر جزءاً من مالك أو كله. المحتوى ليس نصيحة استثمارية. للبالغين 18 عاماً فأكثر.",
+    "en": "📱 MatrixCEX on your iPhone home screen.\n\nYou can add the platform to your home screen so it opens like an app, without the browser bar:\n1. Open matrixcex.com in Safari\n2. Tap the Share button\n3. Choose \"Add to Home Screen\", then \"Add\"\n4. Open the MatrixCEX icon from your home screen\n\nTip: create and activate your account from Safari first, then add the icon, because the activation link in your e-mail opens in your device's default browser.\n\nThis is not from an app store: the platform itself opens from an icon on your screen. Android users can find the app on Google Play via matrixcex.com/app\n\n⚠️ Digital asset trading carries high risk and you may lose some or all of your money. Content is not investment advice. For ages 18+."
+  },
+  "x": "📱 أضف منصة MatrixCEX إلى شاشة الآيفون الرئيسية: افتح matrixcex.com في Safari ← مشاركة ← إضافة إلى الشاشة الرئيسية. تفتح مثل التطبيق بلا شريط المتصفح.",
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
