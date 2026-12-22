@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23-1000-daily-tpsl-price-alerts",
+  "at": "2026-12-23T10:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "telegram:en",
+    "facebook",
+    "x:main"
+  ],
+  "text": {
+    "ar": "🛠️ أدوات تساعدك في صفحة العقود الآجلة والتداول\n\n🎯 جني الربح ووقف الخسارة يغلقان مركزك تلقائياً عند الحد الذي تختاره. تضعهما في نموذج الأمر أو على بطاقة المركز في صفحة العقود الآجلة. قد يختلف التنفيذ قليلاً عن الحد عند حركة السوق السريعة.\n\n🔔 تنبيهات الأسواق: من قائمة «التداول» افتح التنبيهات واختر العملة والحد، فتصلك رسالة على بريدك عند الوصول إليه.\n\n🔗 matrixcex.com",
+    "en": "🛠️ Tools that help you on the futures and trading pages\n\n🎯 Take-profit and stop-loss close your position automatically at the level you choose. Set them in the order form or on the position card in the futures page. The execution may differ slightly from the level when the market moves fast.\n\n🔔 Market alerts: in the «Trade» menu open the alerts, choose the coin and the level, and you get an e-mail when it is reached.\n\n🔗 matrixcex.com"
+  },
+  "x": "🎯 جني الربح ووقف الخسارة يغلقان مركزك تلقائياً عند الحد الذي تختاره. تضعهما في نموذج الأمر أو على بطاقة المركز في صفحة العقود الآجلة. قد يختلف التنفيذ قليلاً عن الحد عند حركة السوق السريعة.\n\n🔗 matrixcex.com",
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
