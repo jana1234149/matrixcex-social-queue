@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-1000-daily-signup-language",
+  "at": "2026-12-25T10:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "telegram:en",
+    "facebook",
+    "x:main"
+  ],
+  "text": {
+    "ar": "📝 التسجيل: افتح matrixcex.com واضغط «إنشاء حساب»، اكتب بريدك واختر بلد إقامتك، ثم افتح الرسالة التي تصلك واضغط «تفعيل الحساب» واختر كلمة مرور. العمر 18 عاماً فأكثر، وحساب واحد لكل شخص.\n\n🌐 المنصة تعمل بالعربية والإنكليزية والتركية. تغيّر اللغة من زر اللغة أعلى الصفحة.\n\n🔗 matrixcex.com",
+    "en": "📝 To sign up: open matrixcex.com, press «Sign up», enter your e-mail and country of residence, then open the message you receive, press «Activate account» and choose a password. You must be 18 or older, one account per person.\n\n🌐 The platform works in Arabic, English and Turkish. Change the language with the language button at the top of the page.\n\n🔗 matrixcex.com"
+  },
+  "x": "📝 التسجيل: افتح matrixcex.com واضغط «إنشاء حساب»، اكتب بريدك واختر بلد إقامتك، ثم افتح الرسالة التي تصلك واضغط «تفعيل الحساب» واختر كلمة مرور. العمر 18 عاماً فأكثر، وحساب واحد لكل شخص.\n\n🔗 matrixcex.com",
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
