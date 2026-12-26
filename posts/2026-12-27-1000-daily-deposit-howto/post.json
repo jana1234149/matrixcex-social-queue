@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-27-1000-daily-deposit-howto",
+  "at": "2026-12-27T10:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "telegram:en",
+    "facebook",
+    "x:main"
+  ],
+  "text": {
+    "ar": "📥 خطوات الإيداع: المحفظة ← إيداع ← اختر العملة والشبكة ← انسخ العنوان من حسابك. أرسل العملة نفسها على الشبكة نفسها فقط. يُضاف الرصيد بعد اكتمال تأكيدات الشبكة. تأكد أولاً من الشريط أعلى الموقع أن العملة والشبكة مفتوحتان.\n\n⚠️ المبالغ المرسلة على شبكة خاطئة أو إلى عنوان خاطئ قد تضيع، وقد لا نستطيع استعادتها. إن حدث ذلك فاكتب لنا من مركز المساعدة في الموقع مع رقم المعاملة.\n\n🔗 matrixcex.com",
+    "en": "📥 To deposit: Wallet → Deposit → choose the coin and the network → copy the address from your account. Send only that coin on that network. The balance is added after the network confirmations. First check in the bar at the top of the site that the coin and network are open.\n\n⚠️ Amounts sent on a wrong network or to a wrong address may be lost, and we may not be able to recover them. If it happened, write to us from the Help center on the site with the transaction number.\n\n🔗 matrixcex.com"
+  },
+  "x": "📥 خطوات الإيداع: المحفظة ← إيداع ← اختر العملة والشبكة ← انسخ العنوان من حسابك. أرسل العملة نفسها على الشبكة نفسها فقط. يُضاف الرصيد بعد اكتمال تأكيدات الشبكة. تأكد أولاً من الشريط أعلى الموقع أن العملة والشبكة مفتوحتان.\n\n🔗 matrixcex.com",
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
