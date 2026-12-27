@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-28-1000-daily-withdraw-howto",
+  "at": "2026-12-28T10:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "telegram:en",
+    "facebook",
+    "x:main"
+  ],
+  "text": {
+    "ar": "📤 خطوات السحب: المحفظة ← سحب ← اختر العملة والشبكة، اكتب العنوان والمبلغ، حدّد المستلم والوجهة، ثم أكّد. يلزم التحقق من الهوية (المستوى 2). الرسوم والحد الأدنى يظهران قبل التأكيد. راجع العنوان جيداً: السحب بعد إرساله لا يُلغى.\n\n⏳ أول سحب في حسابك ينتظر 24 ساعة للحماية. بعدها تُرسل السحوبات بلا هذا الانتظار، وقد تراجع الإدارة بعضها قبل الإرسال. حالة السحب تظهر في سجل المحفظة.\n\n🔗 matrixcex.com",
+    "en": "📤 To withdraw: Wallet → Withdraw → choose the coin and network, enter the address and amount, say who receives it and where it goes, then confirm. Identity verification (level 2) is required. The fee and the minimum are shown before you confirm. Check the address well: a withdrawal cannot be cancelled once sent.\n\n⏳ The first withdrawal of your account waits 24 hours for protection. Later ones go without this wait, though the management may review some before sending. The status is shown in the Wallet history.\n\n🔗 matrixcex.com"
+  },
+  "x": "📤 خطوات السحب: المحفظة ← سحب ← اختر العملة والشبكة، اكتب العنوان والمبلغ، حدّد المستلم والوجهة، ثم أكّد. يلزم التحقق من الهوية (المستوى 2). الرسوم والحد الأدنى يظهران قبل التأكيد. راجع العنوان جيداً: السحب بعد إرساله لا يُلغى.\n\n🔗 matrixcex.com",
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
