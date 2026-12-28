@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-29-1000-daily-kyc-steps-docs",
+  "at": "2026-12-29T10:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "telegram:en",
+    "facebook",
+    "x:main"
+  ],
+  "text": {
+    "ar": "🪪 خطوات التحقق من الهوية: حسابي ← التحقق من الهوية ← «ابدأ التحقق». صوّر وجهَي الوثيقة، ثم انظر إلى الكاميرا لثوانٍ. الفحص الآلي يستغرق دقائق، ثم تعتمد الإدارة الطلب ويصلك الرد على بريدك.\n\n📄 الوثائق المقبولة: هوية شخصية أو جواز سفر أو إقامة، سارية المفعول. لا تُقبل الوثيقة نفسها في أكثر من حساب.\n\n🔗 matrixcex.com",
+    "en": "🪪 Identity verification steps: My account → Identity verification → «Start verification». Photograph both sides of the document, then look at the camera for a few seconds. The automatic check takes minutes, then the management approves the request and you get the answer by e-mail.\n\n📄 Accepted documents: a national ID card, a passport or a residence permit, still valid. The same document is not accepted on more than one account.\n\n🔗 matrixcex.com"
+  },
+  "x": "🪪 خطوات التحقق من الهوية: حسابي ← التحقق من الهوية ← «ابدأ التحقق». صوّر وجهَي الوثيقة، ثم انظر إلى الكاميرا لثوانٍ. الفحص الآلي يستغرق دقائق، ثم تعتمد الإدارة الطلب ويصلك الرد على بريدك.\n\n🔗 matrixcex.com",
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
