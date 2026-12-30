@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-31-1000-daily-p2p-how-to-buy",
+  "at": "2026-12-31T10:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "telegram:en",
+    "facebook",
+    "x:main"
+  ],
+  "text": {
+    "ar": "🤝 في P2P تشتري USDT أو تبيعه مع مستخدم آخر بالعملة المحلية. المنصة تحجز عملات البائع حتى يؤكد وصول المال. الدفع المحلي يتم مباشرة بين الطرفين خارج المنصة. يلزم التحقق من الهوية (المستوى 2).\n\n🛒 للشراء عبر P2P: افتح صفحة P2P، اختر إعلاناً وطريقة دفع، ادفع من حساب باسمك إلى الحساب الظاهر في الطلب خلال المهلة، ثم اضغط «دفعت، أبلغ البائع». تصلك العملات عندما يؤكد البائع الاستلام.\n\n🔗 matrixcex.com",
+    "en": "🤝 In P2P you buy or sell USDT with another user in local currency. The platform holds the seller's coins until he confirms the money arrived. The local payment goes directly between the two sides, outside the platform. Identity verification (level 2) is required.\n\n🛒 To buy on P2P: open the P2P page, choose an ad and a payment method, pay from an account in your own name to the account shown in the order within the time limit, then press «I've paid, notify the seller». You get the coins when the seller confirms he received the money.\n\n🔗 matrixcex.com"
+  },
+  "x": "🛒 للشراء عبر P2P: افتح صفحة P2P، اختر إعلاناً وطريقة دفع، ادفع من حساب باسمك إلى الحساب الظاهر في الطلب خلال المهلة، ثم اضغط «دفعت، أبلغ البائع». تصلك العملات عندما يؤكد البائع الاستلام.\n\n🔗 matrixcex.com",
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
