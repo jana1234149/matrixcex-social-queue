@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-01-1000-daily-p2p-sell-dispute",
+  "at": "2027-01-01T10:00:00+03:00",
+  "targets": [
+    "telegram:ar",
+    "telegram:en",
+    "facebook",
+    "x:main"
+  ],
+  "text": {
+    "ar": "💰 للبيع عبر P2P: لا تحرّر العملات قبل أن ترى المال في حسابك فعلاً ومن اسم المشتري نفسه. صورة الإيصال وحدها لا تكفي.\n\n🧾 رسوم P2P على البائع فقط وتظهر له قبل التأكيد، والمشتري بلا رسوم.\n\n⚖️ عند أي خلاف في طلب P2P اضغط «فتح نزاع» من صفحة الطلب وأرسل إثباتاتك في محادثته. تبقى العملات محجوزة حتى تقرر الإدارة. لا تكمل أي اتفاق خارج المنصة.\n\n🔗 matrixcex.com",
+    "en": "💰 To sell on P2P: never release the coins before you really see the money in your account, coming from the buyer's own name. A picture of the receipt is not enough.\n\n🧾 The P2P fee is paid by the seller only and is shown to him before he confirms; the buyer pays none.\n\n⚖️ If there is a problem with a P2P order, press «Open dispute» on the order page and send your proof in its chat. The coins stay held until the management decides. Never settle anything outside the platform.\n\n🔗 matrixcex.com"
+  },
+  "x": "💰 للبيع عبر P2P: لا تحرّر العملات قبل أن ترى المال في حسابك فعلاً ومن اسم المشتري نفسه. صورة الإيصال وحدها لا تكفي.\n\n⚖️ عند أي خلاف في طلب P2P اضغط «فتح نزاع» من صفحة الطلب وأرسل إثباتاتك في محادثته.\n\n🔗 matrixcex.com",
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
