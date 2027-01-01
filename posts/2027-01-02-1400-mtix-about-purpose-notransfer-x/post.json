@@ -1,0 +1,14 @@
+{
+  "id": "2027-01-02-1400-mtix-about-purpose-notransfer-x",
+  "at": "2027-01-02T14:00:00+03:00",
+  "targets": [
+    "x:mtix"
+  ],
+  "text": {
+    "ar": "🪙 MTIX هي عملة مجموعة ماتركس على شبكة BNB Smart Chain.\n🛡️ لن يطلب منك أي شخص من فريق ماتركس تحويل أموال أو مشاركة مفاتيح محفظتك.\n🔗 https://matrixstoken.com/?lang=ar&utm_source=x&utm_medium=social&utm_campaign=mtix",
+    "en": "🪙 MTIX is the coin of Matrix Groups on BNB Smart Chain.\n🛡️ No one from the Matrix team will ever ask you to transfer money or share your wallet keys.\n🔗 https://matrixstoken.com/?lang=en&utm_source=x&utm_medium=social&utm_campaign=mtix"
+  },
+  "media": null,
+  "media_type": null,
+  "pin": false
+}
